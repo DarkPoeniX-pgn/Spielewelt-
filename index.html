@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meine Spielewelt</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: white;
+    padding: 40px 20px;
+  }
+  h1 { text-align: center; font-size: 3rem; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+  p.subtitle { text-align: center; font-size: 1.2rem; margin-bottom: 40px; opacity: 0.9; }
+  .games {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+  .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+  }
+  .emoji { font-size: 4rem; margin-bottom: 15px; display: block; }
+  h2 { font-size: 1.6rem; margin-bottom: 10px; }
+  .desc { opacity: 0.9; font-size: 1rem; }
+</style>
+</head>
+<body>
+  <h1>🎮 Meine Spielewelt</h1>
+  <p class="subtitle">Wähle ein Spiel und hab Spaß!</p>
+  <div class="games">
+    <a href="https://DarkPoeniX-pgn.github.io/TichTackToe/" class="card" target="_blank">
+      <span class="emoji">⭕</span>
+      <h2>Tic-Tac-Toe</h2>
+      <p class="desc">Klassisch gegen einen Freund spielen</p>
+    </a>
+    <a href="https://DarkPoeniX-pgn.github.io/Snake/" class="card" target="_blank">
+      <span class="emoji">🐍</span>
+      <h2>Snake</h2>
+      <p class="desc">Friss die Äpfel und werde länger!</p>
+    </a>
+    <a href="https://DarkPoeniX-pgn.github.io/Memory/" class="card" target="_blank">
+      <span class="emoji">🧠</span>
+      <h2>Memory</h2>
+      <p class="desc">Finde die gleichen Paare</p>
+    </a>
+    <a href="https://DarkPoeniX-pgn.github.io/Pong/" class="card" target="_blank">
+      <span class="emoji">🏓</span>
+      <h2>Pong</h2>
+      <p class="desc">Schlage den Ball zurück</p>
+    </a>
+    <a href="https://DarkPoeniX-pgn.github.io/Guess/" class="card" target="_blank">
+      <span class="emoji">🔢</span>
+      <h2>Zahlen-Raten</h2>
+      <p class="desc">Errate die geheime Zahl</p>
+    </a>
+    <a href="https://DarkPoeniX-pgn.github.io/Reaktion-/" class="card" target="_blank">
+      <span class="emoji">⚡</span>
+      <h2>Reaktionstest</h2>
+      <p class="desc">Wie schnell bist du?</p>
+    </a>
+    <a href="https://DarkPoeniX-pgn.github.io/Catch/" class="card" target="_blank">
+      <span class="emoji">⭐</span>
+      <h2>Fang die Sterne</h2>
+      <p class="desc">Sammle so viele Sterne wie möglich</p>
+    </a>
+  </div>
+</body>
+</html>
